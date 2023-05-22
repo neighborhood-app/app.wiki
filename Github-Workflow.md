@@ -38,10 +38,10 @@
   - Run `git push --set-upstream origin <branch_name>`  - Pushes the changes to the remote repository. In our case the command will be `git push --set-upstream origin 6-test-issue`. *The `--set-upstream` flag is necesarry only on the first push. After the initial push you can just use `git push <branch_name>`*
 
 8. As you work on your branch, it is very important to keep it up to date with the changes other team members make on the main branch. In order to do that: 
-  - git checkout main
-  - git pull (in order to pull the latest changes from the remote)
-  - git checkout feature_branch_name
-  - git merge main (merges the changes from the main branch into your feature branch)
+  - `git checkout main`
+  - `git pull` (in order to pull the latest changes from the remote)
+  - `git checkout feature_branch_name`
+  - `git merge main` (merges the changes from the main branch into your feature branch)
 
 8. In order to implement the changes made in the new new branch back to the `main` branch we need to create a Pull Request.
   - Switch to the newly created feature branch and then click on ‘Compare & Pull Request’.
