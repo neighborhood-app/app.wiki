@@ -1,8 +1,8 @@
 ## Github Workflow
 
 ### If you start working on a branch started by a teammate
-1. Find out the remote branch name;
-2. In the local git repository run the command `git switch remote_branch_name`;
+1. Find out the remote branch name by running `git fetch` in your terminal while in the project folder and then `git branch -a` to list all of the branches;
+2. In the local git repository run the command `git checkout remote_branch_name`;
 *`git switch` will pull the remote repo to your local machine and set the upstream to the remote repo*;
 3. Continue from point 6 of 'If you start working on a fresh issue'.
 
@@ -37,13 +37,19 @@
   - Run `git commit -m 'Short message describing what you did'`
   - Run `git push --set-upstream origin <branch_name>`  - Pushes the changes to the remote repository. In our case the command will be `git push --set-upstream origin 6-test-issue`. *The `--set-upstream` flag is necesarry only on the first push. After the initial push you can just use `git push <branch_name>`*
 
+8. As you work on your branch, it is very important to keep it up to date with the changes other team members make on the main branch. In order to do that: 
+  - git checkout main
+  - git pull (in order to pull the latest changes from the remote)
+  - git checkout feature_branch_name
+  - git merge main (merges the changes from the main branch into your feature branch)
+
 8. In order to implement the changes made in the new new branch back to the `main` branch we need to create a Pull Request.
   - Switch to the newly created feature branch and then click on ‘Compare & Pull Request’.
 ![6  Switch to branch](https://user-images.githubusercontent.com/40914437/224488810-8d5b029d-f03d-4890-b895-11f3e716603c.jpg)
   - Write a comment detailing your work and click ‘Create pull request’.
 ![7  Create pull request](https://user-images.githubusercontent.com/40914437/224488821-04d35fd8-f07f-4cfd-b925-0fcd13448ff6.jpg)
 
-9. After approval from the other team members, your branch will be merged with the main branch of the repo.
+9. After approval from the other team members, you can follow the instructions on the GitHub pull request page to merge your branch.
 
 10. Delete the feature branch after it’s been merged to the main branch.
   - Switch to the main branch (you cannot delete the branch that you are in) `git checkout main`
