@@ -1,5 +1,12 @@
 ## Github Workflow
-
+### Make sure you keep your branch up to date with `main`
+If you started working on a separate feature branch and in the meantime someone pushes changes to `main`, the branch you are working on will be outdated. In order to keep your branch up to date with the changes that your teammates make follow these steps:
+Assuming your own branch is checked out:
+1. `git checkout main` - to checkout the main branch
+2. `git pull` - to pull the changes from the remote repository
+3. `git checkout name_of_your_branch` - to checkout back to your branch
+4. `git merge main` - to pull the changes from `main` to your branch
+5. `npm test` - run all the tests just in case
 ### If you start working on a branch started by a teammate
 1. Find out the remote branch name by running `git fetch` in your terminal while in the project folder and then `git branch -a` to list all of the branches;
 2. In the local git repository run the command `git checkout remote_branch_name`;
