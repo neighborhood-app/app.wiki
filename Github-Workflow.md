@@ -52,15 +52,15 @@ Assuming your own branch is checked out:
   - `git push` to push the changes made by `git merge main` to the remote copy of your feature branch (if `git merge main` responds "Already up to date," this step is unnecessary)
 
 
-8. In order to implement the changes made in the new new branch back to the `main` branch we need to create a Pull Request.
+9. In order to implement the changes made in the new new branch back to the `main` branch we need to create a Pull Request.
   - Switch to the newly created feature branch and then click on ‘Compare & Pull Request’.
 ![6  Switch to branch](https://user-images.githubusercontent.com/40914437/224488810-8d5b029d-f03d-4890-b895-11f3e716603c.jpg)
   - Write a comment detailing your work and click ‘Create pull request’.
 ![7  Create pull request](https://user-images.githubusercontent.com/40914437/224488821-04d35fd8-f07f-4cfd-b925-0fcd13448ff6.jpg)
 
-9. After approval from the other team members, you can follow the instructions on the GitHub pull request page to merge your branch.
+10. After approval from the other team members, you can follow the instructions on the GitHub pull request page to merge your branch.
 
-10. Delete the feature branch after it’s been merged to the main branch.
+11. Delete the feature branch after it’s been merged to the main branch.
   - Switch to the main branch (you cannot delete the branch that you are in) `git checkout main`
   - Delete the feature branch locally `git branch -d 6-test-issue`
   - Delete the feature branch from the remote repo `git push origin --delete 6-test-issue`
