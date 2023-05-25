@@ -49,6 +49,8 @@ Assuming your own branch is checked out:
   - `git pull` (in order to pull the latest changes from the remote)
   - `git checkout feature_branch_name`
   - `git merge main` (merges the changes from the main branch into your feature branch)
+  - `git push` to push the changes made by `git merge main` in your feature branch
+
 
 8. In order to implement the changes made in the new new branch back to the `main` branch we need to create a Pull Request.
   - Switch to the newly created feature branch and then click on ‘Compare & Pull Request’.
