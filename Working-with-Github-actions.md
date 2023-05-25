@@ -1,5 +1,7 @@
-The core of setting up automated actions on our repository is a `YAML` file located at `./github/workflows`
-That is where we can define all the jobs that we want to run when certain events are triggered. I won't go into details regarding the implementation (it's quite straightforward, but it requires a bit of research depending on what you want to implement). I found these two resources along with a few google searches enough to get started.
+A workflow is a configurable, automated process that will run one or more 'jobs', in a dedicated 'container' or 'container' like environment, when certain events are triggered.
+The core of setting up automated workflows on our repository is a `YAML` file located at `./github/workflows`.  
+That is where we can define all the jobs that we want to run when certain events are triggered. I won't go into details regarding the implementation (it's quite straightforward, but it requires a bit of research depending on what you want to implement). I found these resources along with a few google searches enough to get started.  
+https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions
 https://fullstackopen.com/en/part11
 https://docs.github.com/en/actions
 
