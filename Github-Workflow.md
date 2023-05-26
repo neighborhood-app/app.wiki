@@ -6,7 +6,8 @@ Assuming your own branch is checked out:
 2. `git pull` - to pull the changes from the remote repository
 3. `git checkout name_of_your_branch` - to checkout back to your branch
 4. `git merge main` - to pull the changes from `main` to your branch
-5. `npm test` - run all the tests just in case
+5. `git push` - to push the changes to `main` from the local copy of your branch to the remote one
+6. `npm test` - run all the tests just in case
 ### If you start working on a branch started by a teammate
 1. Find out the remote branch name by running `git fetch` in your terminal while in the project folder and then `git branch -a` to list all of the branches;
 2. In the local git repository run the command `git checkout remote_branch_name`;
