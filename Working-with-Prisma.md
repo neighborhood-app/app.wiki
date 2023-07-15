@@ -1,2 +1,2 @@
-* Run `npx prisma migrate` after changes made to the prisma.schema in order to apply the changes and re-generate the prisma client. This will also seed the db, using the current seed file.
+* Run `npx prisma migrate dev` after changes made to the prisma.schema in order to apply the changes and re-generate the prisma client. This does not seeds the database.
 * In order to reset the database run `npx prisma migrate reset`.
